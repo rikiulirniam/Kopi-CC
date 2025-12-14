@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi CC - Kopinya PCC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body class="antialiased">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-stone-900/90 backdrop-blur-lg px-6 py-4 flex items-center justify-between border-b border-stone-200 dark:border-amber-800/20 transition-all duration-300 shadow-sm dark:shadow-none">
+        <a href="/" class="flex items-center text-2xl font-bold">
+            <img class="h-14 hover:scale-110 transition" src="/assets/images/logo.png" alt="Logo">
+            <span class="font-bold text-stone-800 dark:text-white">Kopi CC</span>
+        </a>
+
+        <div class="gap-10 hidden md:flex">
+            <a href="#home" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Beranda</a>
+            <a href="#menu" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Tentang</a>
+            <a href="#about" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Galeri</a>
+            <a href="#gallery" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Testimoni</a>
+            <a href="#kontak" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Kontak</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button id="darkModeToggle" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition dark-toggle p-2 rounded-lg hover:bg-amber-600/20" title="Toggle Dark Mode">
+                <i class="fas fa-moon text-xl"></i>
+            </button>
+            <button id="mobileBtn" class="md:hidden text-stone-700 dark:text-white">
+            <i class="fas fa-bars text-2xl"></i>
+        </button>
+    </nav>
+
+    <nav id="mobileMenu" class="fixed top-[73px] left-0 right-0 z-40 bg-white/95 dark:bg-stone-900/95 backdrop-blur-lg border-t border-stone-200 dark:border-amber-800/30 text-center flex flex-col gap-3 py-4 hidden md:hidden transition-all duration-300">
+        <a href="#home" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Beranda</a>
+        <a href="#menu" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Menu</a>
+        <a href="#about" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Tentang</a>
+        <a href="#gallery" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Galeri</a>
+        <a href="#testimoni" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Testimoni</a>
+        <a href="#contact" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Kontak</a>
+    </nav>
+
+    <section id="home" class="min-h-screen pt-[73px] flex items-center relative flex flex-col justify-center overflow-hidden">
+        <img src="assets/images/hero.webp" class="absolute inset-0 w-full h-full object-cover" alt="">
+        <div class="bg-gradient-to-b from-black/80 via-black/60 to-black/90 absolute inset-0"></div>
+
+        <div class="px-6 z-10 text-center max-w-5xl mx-auto animate-fadeInUp">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-tight">
+                Kopi <span class="gradient-text">CC</span>
+            </h1>
+            <p class="text-2xl md:text-4xl text-amber-200 mt-6 mb-8">
+                Cita Rasa Asli Indonesia
+            </p>
+            <p class="text-lg md:text-xl text-amber-100/90 max-w-2xl mx-auto mb-12 leading-relaxed">
+                Dari biji terbaik Aceh hingga Papua — kami sajikan kehangatan nusantara dalam setiap cangkir.
+            </p>
+            <button class="group relative inline-flex items-center gap-3 bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-500 hover:to-amber-400 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-2xl shadow-amber-600/50">
+                Pesan Dari Rumah
+                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="absolute bottom-10 z-10">
+            <i class="fas fa-chevron-down text-4xl text-amber-400 animate-bounce"></i>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 bg-gradient-to-b from-stone-100 to-white dark:from-stone-900 dark:to-stone-800 transition-colors duration-300">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl md:text-6xl font-black text-stone-800 dark:text-amber-50 mb-4">Menu Spesial</h2>
+                <p class="text-xl text-stone-600 dark:text-amber-100">Dipilih & disangrai dengan penuh cinta</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-amber-500 to-amber-600 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/espresso.png" alt="Espresso" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <span class="absolute top-4 right-4 bg-amber-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Popular</span>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Espresso</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 22.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Ekstraksi kopi murni dengan rasa kuat, pekat, dan aromatik.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/cappuccino.png" alt="Cappuccino" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Cappuccino</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 32.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Espresso, susu steamed, dan foam tebal yang lembut.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/caffe late.png" alt="Caffe Latte" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <span class="absolute top-4 right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Best Seller</span>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Caffè Latte</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 34.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Espresso dengan susu steamed creamy dan sedikit foam.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/affogato.png" alt="Affogato" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <span class="absolute top-4 right-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Special</span>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Affogato</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 38.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Espresso panas dituang di atas satu scoop gelato vanilla premium.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/cortado.png" alt="Cortado" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Cortado</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 30.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Espresso "dipotong" dengan sedikit susu steamed hangat.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white dark:bg-stone-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                <div class="relative h-80 overflow-hidden">
+                    <img src="assets/images/menus/mocha.png" alt="Mocha" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <h3 class="text-3xl font-bold mb-2">Mocha</h3>
+                        <p class="text-2xl text-amber-400 font-bold">Rp 36.000</p>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Espresso bertemu cokelat pekat dan susu steamed, ditambah whipped cream di atasnya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-gradient-to-br from-amber-50 via-stone-50 to-amber-50 dark:from-stone-900 dark:via-stone-800 dark:to-stone-900 relative overflow-hidden transition-colors duration-300">
+        <!-- Decorative elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 bg-amber-200/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center mb-16">
+                <div>
+                    <span class="inline-block text-amber-600 dark:text-amber-400 font-semibold mb-4 text-sm tracking-wider uppercase">Tentang Kami</span>
+                    <h2 class="text-5xl md:text-6xl font-black text-stone-800 dark:text-amber-50 mb-6 leading-tight">Cerita Kami</h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-amber-500 to-amber-600 mb-8 rounded-full"></div>
+                    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                        Kopi CC lahir dari kecintaan mendalam terhadap kopi Indonesia. Sejak 2020, kami berkomitmen menghadirkan kopi berkualitas tinggi yang terjangkau.
+                    </p>
+                    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
+                        Setiap biji kami pilih langsung dari petani lokal terbaik di Aceh, Toraja, Kintamani, hingga Papua.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-500 hover:to-amber-400 text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            Pelajari Lebih Lanjut
+                        </button>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-amber-500 to-orange-500 rounded-3xl opacity-20 group-hover:opacity-30 blur-xl transition duration-500"></div>
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="assets/images/coffee shop.png" alt="Coffee Shop" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Cards -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="text-4xl font-black text-amber-600 dark:text-amber-400 mb-2">5+</div>
+                    <div class="text-gray-700 dark:text-gray-300 font-semibold">Tahun Berpengalaman</div>
+                </div>
+                <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="text-4xl font-black text-amber-600 dark:text-amber-400 mb-2">1000+</div>
+                    <div class="text-gray-700 dark:text-gray-300 font-semibold">Pelanggan Puas</div>
+                </div>
+                <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="text-4xl font-black text-amber-600 dark:text-amber-400 mb-2">20+</div>
+                    <div class="text-gray-700 dark:text-gray-300 font-semibold">Varian Menu</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-white dark:bg-stone-900 transition-colors duration-300">
+        <div class="container mx-auto px-6 max-w-7xl text-center">
+            <span class="inline-block text-amber-600 dark:text-amber-400 font-semibold mb-4 text-sm tracking-wider uppercase">Portfolio</span>
+            <h2 class="text-5xl md:text-6xl font-black text-stone-800 dark:text-amber-50 mb-4">Galeri Kami</h2>
+            <p class="text-xl text-stone-600 dark:text-amber-100 mb-4">Berbagai Momen di Tempat Kami</p>
+            <div class="w-24 h-1 bg-gradient-to-r from-amber-500 to-amber-600 mx-auto mb-16 rounded-full"></div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery1.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 1">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery2.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 2">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery3.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 3">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery4.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 4">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery5.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 5">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 aspect-square">
+                    <img src="assets/images/galleries/gallery6.png" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-700" alt="Gallery 6">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-24 bg-gradient-to-br from-amber-50 via-stone-50 to-amber-50 dark:from-stone-900 dark:via-stone-800 dark:to-stone-900 relative overflow-hidden transition-colors duration-300">
+        <!-- Decorative elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-amber-200/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+            <span class="inline-block text-amber-600 dark:text-amber-400 font-semibold mb-4 text-sm tracking-wider uppercase text-center w-full">Testimoni</span>
+            <h2 class="text-5xl md:text-6xl font-black text-center text-stone-800 dark:text-amber-50 mb-4">Apa Kata Mereka</h2>
+            <p class="text-xl text-center text-stone-600 dark:text-amber-100 mb-4">Pelanggan setia kami</p>
+            <div class="w-24 h-1 bg-gradient-to-r from-amber-500 to-amber-600 mx-auto mb-16 rounded-full"></div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- kartu testimonial 1 -->
+                 <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-amber-100/50 dark:border-amber-900/50">
+                    <div class="flex gap-1 text-3xl text-amber-500 dark:text-amber-400 mb-6">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-gray-700 dark:text-gray-300 mb-8 text-lg leading-relaxed relative">
+                        <span class="text-5xl text-amber-500/30 absolute -top-4 -left-2">"</span>
+                        Kopi terbaik yang pernah saya coba!
+                        <span class="text-5xl text-amber-500/30 absolute -bottom-8 -right-2">"</span>
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-amber-100 dark:border-amber-900">
+                        <div class="w-14 h-14 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full flex items-center justify-center text-2xl font-bold text-white shadow-lg">B</div>
+                        <div>
+                            <p class="font-bold text-stone-800 dark:text-amber-50 text-lg">Budi Santoso</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Pengusaha</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- kartu testimonial 2 -->
+                <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-amber-100/50 dark:border-amber-900/50">
+                    <div class="flex gap-1 text-3xl text-amber-500 mb-6">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-gray-700 dark:text-gray-300 mb-8 text-lg leading-relaxed relative">
+                        <span class="text-5xl text-amber-500/30 absolute -top-4 -left-2">"</span>
+                        Tempat nyaman, kopi enak, pelayanan ramah. Highly recommended!
+                        <span class="text-5xl text-amber-500/30 absolute -bottom-8 -right-2">"</span>
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-amber-100 dark:border-amber-900">
+                        <div class="w-14 h-14 bg-gradient-to-br from-pink-400 to-pink-600 rounded-full flex items-center justify-center text-2xl font-bold text-white shadow-lg">S</div>
+                        <div>
+                            <p class="font-bold text-stone-800 dark:text-amber-50 text-lg">Siti Nurhaliza</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- kartu testimonial 3 -->
+                <div class="bg-white/80 dark:bg-stone-800/80 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-amber-100/50 dark:border-amber-900/50">
+                    <div class="flex gap-1 text-3xl text-amber-500 dark:text-amber-400 mb-6">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="italic text-gray-700 dark:text-gray-300 mb-8 text-lg leading-relaxed relative">
+                        <span class="text-5xl text-amber-500/30 absolute -top-4 -left-2">"</span>
+                        Setiap varian punya karakter unik. Worth it!
+                        <span class="text-5xl text-amber-500/30 absolute -bottom-8 -right-2">"</span>
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-amber-100 dark:border-amber-900">
+                        <div class="w-14 h-14 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-2xl font-bold text-white shadow-lg">A</div>
+                        <div>
+                            <p class="font-bold text-stone-800 dark:text-amber-50 text-lg">Ahmad Fauzi</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Mahasiswa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white dark:bg-stone-900 relative overflow-hidden transition-colors duration-300">
+        <!-- Decorative elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 bg-amber-200/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <div class="text-center mb-16">
+                <span class="inline-block text-amber-600 dark:text-amber-400 font-semibold mb-4 text-sm tracking-wider uppercase">Hubungi Kami</span>
+                <h2 class="text-5xl md:text-6xl font-black text-stone-800 dark:text-amber-50 mb-4">Mari Terhubung</h2>
+                <p class="text-xl text-stone-600 dark:text-amber-100 mb-4">Kami siap melayani Anda</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-amber-500 to-amber-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <!-- Contact Info Cards -->
+                <div class="bg-gradient-to-br from-amber-50 to-white dark:from-stone-800 dark:to-stone-700 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-800 dark:text-amber-50 text-lg mb-2">Alamat</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Jl. Kopi No. 123, Semarang</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-white dark:from-stone-800 dark:to-stone-700 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-phone text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-800 dark:text-amber-50 text-lg mb-2">Telepon</h3>
+                    <p class="text-gray-600 dark:text-gray-300">(021) 1234-5678</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-white dark:from-stone-800 dark:to-stone-700 p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-amber-100 dark:border-amber-900">
+                    <div class="w-14 h-14 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-envelope text-white text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-stone-800 dark:text-amber-50 text-lg mb-2">Email</h3>
+                    <p class="text-gray-600 dark:text-gray-300">info@kopi-cc.com</p>
+                </div>
+            </div>
+            
+            <!-- Form -->
+            <form class="bg-gradient-to-br from-amber-50/50 to-white/50 dark:from-stone-800/50 dark:to-stone-700/50 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-xl border border-amber-100 dark:border-amber-900" action="{endpoint formspree kamu}" method="post">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-amber-900 dark:text-amber-400 font-bold mb-3 text-sm uppercase tracking-wide">Nama Lengkap</label>
+                        <input 
+                            name="name"
+                            type="text" 
+                            class="w-full px-5 py-4 bg-white dark:bg-stone-700 dark:text-white border-2 border-amber-200 dark:border-amber-900 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-300 shadow-sm"
+                            placeholder="Masukkan nama Anda"
+                            required
+                        >
+                    </div>
+                    <div>
+                        <label class="block text-amber-900 dark:text-amber-400 font-bold mb-3 text-sm uppercase tracking-wide">Email</label>
+                        <input 
+                            name="email"
+                            type="email" 
+                            class="w-full px-5 py-4 bg-white dark:bg-stone-700 dark:text-white border-2 border-amber-200 dark:border-amber-900 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-300 shadow-sm"
+                            placeholder="email@contoh.com"
+                            required
+                        >
+                    </div>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-amber-900 dark:text-amber-400 font-bold mb-3 text-sm uppercase tracking-wide">Nomor Telepon</label>
+                    <input 
+                        name="phone"
+                        type="tel" 
+                        class="w-full px-5 py-4 bg-white dark:bg-stone-700 dark:text-white border-2 border-amber-200 dark:border-amber-900 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-300 shadow-sm"
+                        placeholder="08xx xxxx xxxx"
+                    >
+                </div>
+        
+                <div class="mb-8">
+                    <label class="block text-amber-900 dark:text-amber-400 font-bold mb-3 text-sm uppercase tracking-wide">Pesan</label>
+                    <textarea 
+                        name="message"
+                        rows="5" 
+                        class="w-full px-5 py-4 bg-white dark:bg-stone-700 dark:text-white border-2 border-amber-200 dark:border-amber-900 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-300 shadow-sm resize-none"
+                        placeholder="Tulis pesan Anda di sini..."
+                        required
+                    ></textarea>
+                </div>
+                
+                <button 
+                    type="submit" 
+                    class="w-full bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-500 hover:to-amber-400 text-white px-8 py-5 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl shadow-amber-600/50 flex items-center justify-center gap-3"
+                >
+                    <i class="fas fa-paper-plane"></i>
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </section>
+    <footer class="bg-gradient-to-br from-stone-900 via-stone-800 to-stone-900 text-white py-16 relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-amber-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-orange-600/10 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <img src="assets/images/logo.png" alt="" class="h-12"> Kopi CC
+                    </h3>
+                    <p class="text-amber-100 mb-6 leading-relaxed">Menyajikan kopi nusantara terbaik sejak 2020.</p>
+                    
+                    <!-- Social Media -->
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 bg-amber-600/20 hover:bg-amber-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600/20 hover:bg-amber-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600/20 hover:bg-amber-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-600/20 hover:bg-amber-600 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6 text-amber-400">Menu</h4>
+                    <ul class="space-y-3 text-amber-100">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors duration-300 flex items-center gap-2">
+                            <i class="fas fa-chevron-right text-xs"></i> Beranda
+                        </a></li>
+                        <li><a href="#menu" class="hover:text-amber-400 transition-colors duration-300 flex items-center gap-2">
+                            <i class="fas fa-chevron-right text-xs"></i> Menu
+                        </a></li>
+                        <li><a href="#about" class="hover:text-amber-400 transition-colors duration-300 flex items-center gap-2">
+                            <i class="fas fa-chevron-right text-xs"></i> Tentang
+                        </a></li>
+                        <li><a href="#gallery" class="hover:text-amber-400 transition-colors duration-300 flex items-center gap-2">
+                            <i class="fas fa-chevron-right text-xs"></i> Galeri
+                        </a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6 text-amber-400">Kontak</h4>
+                    <ul class="space-y-3 text-amber-100">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-amber-500 mt-1"></i>
+                            <span>Jl. Kopi No. 123, Semarang</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-amber-500"></i>
+                            <span>(021) 1234-5678</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-amber-500"></i>
+                            <span>info@kopi-cc.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-6 text-amber-400">Jam Buka</h4>
+                    <ul class="space-y-3 text-amber-100">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-amber-500"></i>
+                            <div>
+                                <div class="font-semibold">Senin–Jumat</div>
+                                <div class="text-sm">07:00–22:00</div>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-amber-500"></i>
+                            <div>
+                                <div class="font-semibold">Sabtu–Minggu</div>
+                                <div class="text-sm">08:00–23:00</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-amber-800/30 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-amber-100/80 text-sm">
+                    <p>© 2025 Kopi CC. Untuk pecinta kopi Indonesia.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="hover:text-amber-400 transition-colors">Kebijakan Privasi</a>
+                        <a href="#" class="hover:text-amber-400 transition-colors">Syarat & Ketentuan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
