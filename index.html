@@ -16,36 +16,38 @@
     <link rel="icon" href="assets/images/logo.png">
 </head>
 <body class="antialiased">
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-stone-900/90 backdrop-blur-lg px-6 py-4 flex items-center justify-between border-b border-stone-200 dark:border-amber-800/20 transition-all duration-300 shadow-sm dark:shadow-none">
-        <a href="/" class="flex items-center text-2xl font-bold">
-            <img class="h-14 hover:scale-110 transition" src="/assets/images/logo.png" alt="Logo">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-stone-900/90 backdrop-blur-lg px-4 md:px-6 py-3 md:py-4 flex items-center justify-between border-b border-stone-200 dark:border-amber-800/20 transition-all duration-300 shadow-sm dark:shadow-none">
+        <a href="/" class="flex items-center gap-2 text-xl md:text-2xl font-bold">
+            <img class="h-10 md:h-14 hover:scale-110 transition" src="/assets/images/logo.png" alt="Logo">
             <span class="font-bold text-stone-800 dark:text-white">Kopi CC</span>
         </a>
 
         <div class="gap-10 hidden md:flex">
             <a href="#home" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Beranda</a>
-            <a href="#menu" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Tentang</a>
-            <a href="#about" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Galeri</a>
-            <a href="#gallery" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Testimoni</a>
-            <a href="#kontak" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Kontak</a>
+            <a href="#menu" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Menu</a>
+            <a href="#about" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Tentang</a>
+            <a href="#gallery" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Galeri</a>
+            <a href="#testimoni" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Testimoni</a>
+            <a href="#contact" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition font-medium">Kontak</a>
         </div>
 
-        <div class="flex items-center gap-4">
-            <button id="darkModeToggle" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition dark-toggle p-2 rounded-lg hover:bg-amber-600/20" title="Toggle Dark Mode">
-                <i class="fas fa-moon text-xl"></i>
+        <div class="flex items-center gap-2 md:gap-4">
+            <button id="darkModeToggle" class="text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 transition p-2 rounded-lg hover:bg-amber-600/20" title="Toggle Dark Mode">
+                <i class="fas fa-moon text-lg md:text-xl"></i>
             </button>
-            <button id="mobileBtn" class="md:hidden text-stone-700 dark:text-white">
-            <i class="fas fa-bars text-2xl"></i>
-        </button>
+            <button id="mobileBtn" class="md:hidden text-stone-700 dark:text-white p-2">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
     </nav>
 
-    <nav id="mobileMenu" class="fixed top-[73px] left-0 right-0 z-40 bg-white/95 dark:bg-stone-900/95 backdrop-blur-lg border-t border-stone-200 dark:border-amber-800/30 text-center flex flex-col gap-3 py-4 hidden md:hidden transition-all duration-300">
-        <a href="#home" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Beranda</a>
-        <a href="#menu" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Menu</a>
-        <a href="#about" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Tentang</a>
-        <a href="#gallery" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Galeri</a>
-        <a href="#testimoni" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Testimoni</a>
-        <a href="#contact" class="block text-xl text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400">Kontak</a>
+    <nav id="mobileMenu" class="fixed top-[61px] md:top-[73px] left-0 right-0 z-40 bg-white/95 dark:bg-stone-900/95 backdrop-blur-lg border-t border-stone-200 dark:border-amber-800/30 text-center flex flex-col gap-1 py-3 hidden md:hidden transition-all duration-300 shadow-lg">
+        <a href="#home" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Beranda</a>
+        <a href="#menu" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Menu</a>
+        <a href="#about" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Tentang</a>
+        <a href="#gallery" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Galeri</a>
+        <a href="#testimoni" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Testimoni</a>
+        <a href="#contact" class="mobileNavMenuItem block text-lg py-2.5 px-4 text-stone-700 dark:text-white hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-50 dark:hover:bg-stone-800 transition-colors">Kontak</a>
     </nav>
 
     <section id="home" class="min-h-screen pt-[73px] flex items-center relative flex flex-col justify-center overflow-hidden">

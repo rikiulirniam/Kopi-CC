@@ -1,14 +1,15 @@
-// Mobile menu toggle
 document.getElementById('mobileBtn').addEventListener('click', () => {
     document.getElementById('mobileMenu').classList.toggle('hidden');
 });
 
-// Dark mode toggle
+document.getElementById('mobileMenu').addEventListener("click", () => {
+    document.getElementById('mobileMenu').classList.add('hidden');
+})
+
 const darkModeToggle = document.getElementById('darkModeToggle');
 const html = document.documentElement;
 const icon = darkModeToggle.querySelector('i');
 
-// Check for saved dark mode preference or default to light mode
 const currentMode = localStorage.getItem('darkMode') || 'light';
 if (currentMode === 'dark') {
     html.classList.add('dark');
@@ -16,7 +17,6 @@ if (currentMode === 'dark') {
     icon.classList.add('fa-sun');
 }
 
-// Toggle dark mode on button click
 darkModeToggle.addEventListener('click', () => {
     html.classList.toggle('dark');
     
